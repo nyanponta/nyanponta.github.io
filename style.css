@@ -1,0 +1,492 @@
+/* =========================
+   基本設定
+========================= */
+
+:root {
+    --background: #f5f5f1;
+    --white: #ffffff;
+    --text: #292e29;
+    --subtext: #777e76;
+    --green: #536b5c;
+    --darkgreen: #34483c;
+    --line: #dfe2da;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family:
+        "Noto Sans JP",
+        "Yu Gothic",
+        Meiryo,
+        sans-serif;
+    line-height: 1.8;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================
+   ヘッダー
+========================= */
+
+.header {
+    height: 78px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(245, 245, 241, 0.96);
+    border-bottom: 1px solid var(--line);
+}
+
+.logo {
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    font-size: 8px;
+    color: var(--subtext);
+    letter-spacing: 2px;
+}
+
+.navigation {
+    display: flex;
+    gap: 35px;
+}
+
+.navigation a {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: var(--green);
+}
+
+.menu-button {
+    display: none;
+}
+
+
+/* =========================
+   トップページ
+========================= */
+
+.hero {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            110deg,
+            #e9ece5,
+            #f5f5f1
+        );
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.subtitle {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 500;
+    letter-spacing: 5px;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.hero-description {
+    color: var(--subtext);
+    font-size: 13px;
+    line-height: 2.2;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 35px;
+
+    background: var(--darkgreen);
+    color: white;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    transition: background 0.2s;
+}
+
+.main-button:hover {
+    background: var(--green);
+}
+
+
+/* =========================
+   共通セクション
+========================= */
+
+.section {
+    max-width: 1120px;
+    margin: auto;
+    padding: 100px 5%;
+}
+
+.section-title {
+    margin-bottom: 45px;
+}
+
+.section-title > p {
+    color: var(--green);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    margin: 5px 0;
+}
+
+.section-title span {
+    color: var(--subtext);
+    font-size: 12px;
+}
+
+
+/* =========================
+   作品紹介
+========================= */
+
+.work-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.work-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    transition: transform 0.2s;
+}
+
+.work-card:hover {
+    transform: translateY(-5px);
+}
+
+.work-image {
+    height: 190px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.fantasy {
+    background: linear-gradient(135deg, #718879, #35483c);
+}
+
+.gear {
+    background: linear-gradient(135deg, #747278, #35343b);
+}
+
+.star {
+    background: linear-gradient(135deg, #78889a, #37485d);
+}
+
+.work-info {
+    padding: 25px;
+}
+
+.category {
+    color: var(--green);
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.work-info h3,
+.download-card h3 {
+    font-size: 19px;
+    margin: 8px 0;
+}
+
+.work-info > p:not(.category) {
+    min-height: 55px;
+    color: var(--subtext);
+    font-size: 12px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding-bottom: 5px;
+
+    border-bottom: 1px solid #a5b1a7;
+
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--darkgreen);
+}
+
+
+/* =========================
+   ダウンロード
+========================= */
+
+.download-section {
+    padding-top: 55px;
+}
+
+.download-list {
+    border-top: 1px solid var(--line);
+}
+
+.download-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    padding: 25px 5px;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.download-card p:not(.category) {
+    color: var(--subtext);
+    font-size: 12px;
+    margin: 0;
+}
+
+.coming-soon {
+    flex-shrink: 0;
+    padding: 7px 15px;
+
+    border: 1px solid #cbd3ca;
+    color: var(--subtext);
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   お知らせ
+========================= */
+
+.news-list {
+    border-top: 1px solid var(--line);
+}
+
+.news-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 22px 5px;
+
+    border-bottom: 1px solid var(--line);
+    font-size: 12px;
+}
+
+.news-item time {
+    color: var(--subtext);
+    white-space: nowrap;
+}
+
+.news-item p {
+    flex: 1;
+    margin: 0;
+}
+
+.news-item span {
+    color: var(--green);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   制作者紹介
+========================= */
+
+.about-section {
+    background: #e9ece6;
+    padding: 90px 8%;
+}
+
+.about-inner {
+    max-width: 1120px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.about-inner h2 {
+    color: var(--darkgreen);
+    font-size: 35px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    line-height: 1.5;
+}
+
+.about-text h3 {
+    font-size: 20px;
+}
+
+.about-text p {
+    color: #626b62;
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+
+/* =========================
+   フッター
+========================= */
+
+.footer {
+    min-height: 100px;
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer p,
+.footer > a:last-child {
+    color: var(--subtext);
+    font-size: 10px;
+}
+
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media (max-width: 760px) {
+
+    .header {
+        height: 68px;
+        padding: 0 5%;
+    }
+
+    .menu-button {
+        display: block;
+        border: none;
+        background: none;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .navigation {
+        display: none;
+
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+
+        padding: 25px 5%;
+
+        background: var(--background);
+        border-bottom: 1px solid var(--line);
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .work-container {
+        grid-template-columns: 1fr;
+    }
+
+    .work-image {
+        height: 160px;
+    }
+
+    .download-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .about-inner {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .news-item {
+        flex-wrap: wrap;
+        gap: 10px 20px;
+    }
+
+    .news-item p {
+        flex-basis: 70%;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
