@@ -490,3 +490,21 @@ a {
         align-items: flex-start;
     }
 }
+/* 作品紹介欄の文字色 */
+.work-content {
+  color: #333333;
+}
+
+/* 作品タイトル */
+.work-content h3 {
+  color: #263d32;
+}
+
+/* スクリーンショット */
+.work-screenshot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
