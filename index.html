@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -14,16 +14,23 @@
 <body>
 
   <!-- ヘッダー -->
-  <header class="site-header">
+  <header class="header">
     <div class="container header-inner">
-      <a href="#" class="logo">KUGA GAKU</a>
+      <a href="#home" class="logo">
+        KUGA GAKU
+        <span>OFFICIAL WEBSITE</span>
+      </a>
 
-      <nav class="main-nav">
+      <nav class="navigation">
         <a href="#home">HOME</a>
         <a href="#works">WORKS</a>
         <a href="#news">NEWS</a>
         <a href="#about">ABOUT</a>
       </nav>
+
+      <button class="menu-button" type="button" aria-label="メニューを開く">
+        ☰
+      </button>
     </div>
   </header>
 
@@ -32,140 +39,162 @@
     <!-- メインビジュアル -->
     <section class="hero" id="home">
       <div class="container hero-content">
-        <p class="hero-subtitle">KUGA GAKU OFFICIAL WEBSITE</p>
+
+        <p class="subtitle">KUGA GAKU OFFICIAL WEBSITE</p>
 
         <h1>物語を、ゲームという形に。</h1>
 
-        <p>
+        <p class="hero-description">
           オリジナルの世界、キャラクター、物語。<br>
           それらをゲームという形で制作しています。
         </p>
 
-        <a href="#works" class="button">
+        <a href="#works" class="main-button">
           作品を見る
         </a>
+
       </div>
     </section>
+
 
     <!-- 作品紹介 -->
     <section class="section" id="works">
-      <div class="container">
+      <div class="section-title">
+        <p>WORKS</p>
+        <h2>作品紹介</h2>
+        <span>制作したゲーム作品を紹介します。</span>
+      </div>
 
-        <div class="section-heading">
-          <p>WORKS</p>
-          <h2>作品紹介</h2>
-        </div>
+      <div class="work-container">
 
-        <div class="works-grid">
+        <!-- Spirit_of： -->
+        <article class="work-card">
 
-          <article class="work-card">
-            <div class="work-image">
-              <span>Spirit_of：</span>
-            </div>
+          <div class="work-image">
+            <img
+              src="images/spirit_of_01.png"
+              alt="Spirit_of：のゲーム画面"
+              class="work-screenshot"
+            >
+          </div>
 
-            <div class="work-content">
-              <img
-                src="images/spirit_of_01.png"
-                alt="Spirit_of：のゲーム画面"
-                class="work-screenshot"
-              >
+          <div class="work-info">
 
-              <p>
-                A.D.1300。<br>
-                記憶喪失の少女・エルナが織りなす、
-                記憶と魔神を巡るファンタジーRPG。
-              </p>
+            <p class="category">FANTASY RPG</p>
 
-              <p class="work-status">公開中｜Windows版 / ZIP形式</p>
-              
-              <a
-                href="https://github.com/nyanponta/nyanponta.github.io/releases/download/v1.0.0/Spirit_of_Ver.1.0.0.Windows.zip"
-                class="button download-button"
-              >
-                <span>→</span> ここをクリックしてダウンロード
-              </a>
-              
-              <p class="download-note">
-                ボタンを押すとゲーム本体のダウンロードが始まります。
-              </p>
-            </div>
-          </article>
+            <h3>Spirit_of：</h3>
 
-          <article class="work-card">
-            <div class="work-image">
-              <span>Spirit_Gear</span>
-            </div>
+            <p>
+              A.D.1300。<br>
+              記憶喪失の少女・エルナが織りなす、
+              記憶と魔神を巡るファンタジーRPG。
+            </p>
 
-            <div class="work-content">
-              <h3>Spirit_Gear</h3>
+            <p class="work-status">
+              公開中｜Windows版 / ZIP形式
+            </p>
 
-              <p>
-                A.D.2000。<br>
-                現代都市を舞台にした男たちのお話
-                Spiritシリーズ第二作の物語。
-              </p>
+            <a
+              href="https://github.com/nyanponta/nyanponta.github.io/releases/download/v1.0.0/Spirit_of_Ver.1.0.0.Windows.zip"
+              class="main-button download-button"
+            >
+              ↓ ゲーム本体をダウンロード
+            </a>
 
-              <p class="work-status">現在制作中</p>
-            </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="work-card">
-            <div class="work-image">
-              <span>Spirit_Star</span>
-            </div>
 
-            <div class="work-content">
-              <h3>Spirit_Star</h3>
+        <!-- Spirit_Gear -->
+        <article class="work-card">
 
-              <p>
-                A.D.3000。<br>
-                はるかな未来を舞台にした物語にしたいなぁ…
-                Spiritシリーズの第三作品
-              </p>
+          <div class="work-image gear">
+            <span>Spirit_Gear</span>
+          </div>
 
-              <p class="work-status">制作予定のみ</p>
-            </div>
-          </article>
+          <div class="work-info">
 
-        </div>
+            <p class="category">MODERN FANTASY RPG</p>
+
+            <h3>Spirit_Gear</h3>
+
+            <p>
+              A.D.2000。<br>
+              現代都市を舞台にした、
+              Spiritシリーズ第二作の物語。
+            </p>
+
+            <p class="work-status">
+              現在制作中
+            </p>
+
+          </div>
+        </article>
+
+
+        <!-- Spirit_Star -->
+        <article class="work-card">
+
+          <div class="work-image star">
+            <span>Spirit_Star</span>
+          </div>
+
+          <div class="work-info">
+
+            <p class="category">SCIENCE FANTASY RPG</p>
+
+            <h3>Spirit_Star</h3>
+
+            <p>
+              A.D.3000。<br>
+              はるかな未来を舞台にした、
+              Spiritシリーズ第三作。
+            </p>
+
+            <p class="work-status">
+              制作予定
+            </p>
+
+          </div>
+        </article>
+
       </div>
     </section>
+
 
     <!-- お知らせ -->
-    <section class="section news-section" id="news">
-      <div class="container">
+    <section class="section download-section" id="news">
+      <div class="section-title">
+        <p>NEWS</p>
+        <h2>お知らせ</h2>
+      </div>
 
-        <div class="section-heading">
-          <p>NEWS</p>
-          <h2>お知らせ</h2>
-        </div>
+      <div class="news-list">
 
-        <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026.12.18</time>
+          <p>Spirit_of：Ver.1.0.0 のダウンロードを公開しました。</p>
+        </article>
 
-          <article class="news-item">
-            <time datetime="2026-12-18">2026.12.18</time>
-            <p>Spirit_of： Ver.1.0.0 のダウンロードを公開しました。</p>
-          </article>
+        <article class="news-item">
+          <time datetime="2026-12-17">2026.12.17</time>
+          <p>公式ホームページの制作を開始しました。</p>
+        </article>
 
-          <article class="news-item">
-            <time datetime="2026-12-17">2026.12.17</time>
-            <p>公式ホームページの制作を開始しました。</p>
-          </article>
-
-        </div>
       </div>
     </section>
 
-    <!-- 制作者紹介 -->
-    <section class="section" id="about">
-      <div class="container">
 
-        <div class="section-heading">
-          <p>ABOUT</p>
+    <!-- 制作者紹介 -->
+    <section class="about-section" id="about">
+      <div class="about-inner">
+
+        <div>
+          <p class="subtitle">ABOUT</p>
           <h2>制作者について</h2>
         </div>
 
-        <div class="about-content">
+        <div class="about-text">
           <h3>久我ガク</h3>
 
           <p>
@@ -187,13 +216,16 @@
 
   </main>
 
+
   <!-- フッター -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>KUGA GAKU OFFICIAL WEBSITE</p>
-      <p>© <span id="copyright-year">2026</span> KUGA GAKU. All Rights Reserved.</p>
-    </div>
+  <footer class="footer">
+    <p>KUGA GAKU OFFICIAL WEBSITE</p>
+    <p>
+      © <span id="copyright-year">2026</span>
+      KUGA GAKU. All Rights Reserved.
+    </p>
   </footer>
 
 </body>
 </html>
+```
